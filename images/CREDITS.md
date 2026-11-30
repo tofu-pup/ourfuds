@@ -39,5 +39,6 @@ The `markiewicz-family-*.webp` header logos and `category-*.webp` illustrations 
 | `crispy-cauliflower-tacos.webp` | [Blomkåltaco](https://vegetarentusiast.no/blomkaltaco/), Vegetarentusiast; image supplied by the user | User-supplied image; original copyright retained |
 | `daddelballer.webp` | Daddelballer on a plate; image supplied by the user | User-supplied image; original copyright retained |
 | `african-stew.webp` | African Stew topped with cilantro and peanuts; image supplied by the user | User-supplied image; original copyright retained |
+| `soul-soothing-african-peanut-stew.webp` | [Soul-Soothing African Peanut Stew](https://www.cbc.ca/life/thegoods/oh-she-glows-soul-soothing-african-peanut-stew-1.5030770), Angela Liddon / Oh She Glows via CBC Life; image supplied by the user, resized and converted to WebP | User-supplied image; original copyright retained |
 
 For a replacement image, verify the permission to reuse it, credit the creator and license here where required, and make the alt text and caption match what the replacement really shows.

@@ -758,6 +758,47 @@
       "image": "images/african-stew.webp",
       "imageAlt": "Rich orange peanut stew topped with cilantro and peanuts in a pan",
       "imageCaption": "African Stew photo supplied by the user."
+    },
+    {
+      "id": "soul-soothing-african-peanut-stew",
+      "title": "Soul-Soothing African Peanut Stew",
+      "category": "Soups",
+      "tags": ["plant-based"],
+      "pinned": false,
+      "servings": 6,
+      "prepTime": 20,
+      "cookTime": 35,
+      "ingredients": [
+        { "quantity": 1, "unit": "tsp", "item": "extra virgin olive oil" },
+        { "quantity": 1, "unit": "medium", "item": "sweet onion, diced" },
+        { "quantity": 3, "unit": "cloves", "item": "garlic, minced" },
+        { "quantity": 1, "unit": "", "item": "red bell pepper, diced" },
+        { "quantity": 1, "unit": "", "item": "jalapeno, diced and seeded if desired (optional)" },
+        { "quantity": 1, "unit": "medium", "item": "sweet potato, peeled and cut into 1/2-inch pieces" },
+        { "quantity": 1, "unit": "28-ounce can", "item": "diced tomatoes, with their juices" },
+        { "quantity": "to taste", "unit": "", "item": "fine-grain sea salt and freshly ground black pepper" },
+        { "quantity": "1/3", "unit": "cup", "item": "natural peanut butter" },
+        { "quantity": 4, "unit": "cups", "item": "vegetable broth, plus more as needed" },
+        { "quantity": "1 1/2", "unit": "tsp", "item": "chili powder" },
+        { "quantity": "1/4", "unit": "tsp", "item": "cayenne pepper (optional)" },
+        { "quantity": 1, "unit": "15-ounce can", "item": "chickpeas, drained and rinsed" },
+        { "quantity": 2, "unit": "handfuls", "item": "baby spinach or kale leaves, stems removed and leaves torn" },
+        { "quantity": "", "unit": "", "item": "fresh cilantro or parsley leaves, for serving" },
+        { "quantity": "", "unit": "", "item": "roasted peanuts, for serving" }
+      ],
+      "steps": [
+        "Warm the olive oil in a large saucepan over medium heat. Cook the onion and garlic for about 5 minutes, until the onion softens and turns translucent.",
+        "Add the bell pepper, optional jalapeno, sweet potato and tomatoes, including their juices. Increase the heat to medium-high and simmer for another 5 minutes. Season with salt and black pepper.",
+        "In a bowl, whisk the peanut butter with 1 cup of the measured broth until smooth. Pour this into the saucepan with the remaining 3 cups of broth, chili powder and optional cayenne.",
+        "Cover and turn the heat down to medium-low. Simmer for 10-20 minutes, until a fork slides easily into the sweet potato.",
+        "Add the chickpeas and greens. Cook until the greens have wilted and the chickpeas are hot, then taste and adjust the salt and pepper. Add extra broth if needed.",
+        "Serve in bowls topped with fresh cilantro or parsley and roasted peanuts."
+      ],
+      "notes": "Angela Liddon's Oh She Glows recipe, shared by CBC Life; instructions paraphrased. Servings and prep/cook times are from The Happy Foodie's edition of the same recipe: https://thehappyfoodie.co.uk/recipes/soul-soothing-african-peanut-stew/ . Cooked rice is an optional addition. Contains peanuts.",
+      "link": "https://www.cbc.ca/life/thegoods/oh-she-glows-soul-soothing-african-peanut-stew-1.5030770",
+      "image": "images/soul-soothing-african-peanut-stew.webp",
+      "imageAlt": "Orange peanut stew with sweet potato, red pepper, chickpeas and greens in a rustic bowl, topped with cilantro and peanuts",
+      "imageCaption": "Soul-Soothing African Peanut Stew photo supplied by the user; recipe by Angela Liddon, Oh She Glows, via CBC Life."
     }
   ]
 }
