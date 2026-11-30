@@ -722,8 +722,8 @@
     },
     {
       "id": "african-stew",
-      "title": "African Stew",
-      "category": "Dinner",
+      "title": "Nora's peanut soup",
+      "category": "Soups",
       "tags": ["plant-based"],
       "pinned": false,
       "servings": null,
@@ -761,7 +761,7 @@
     },
     {
       "id": "soul-soothing-african-peanut-stew",
-      "title": "Soul-Soothing African Peanut Stew",
+      "title": "Oh she glows African peanut stew",
       "category": "Soups",
       "tags": ["plant-based"],
       "pinned": false,
