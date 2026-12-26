@@ -799,6 +799,38 @@
       "image": "images/soul-soothing-african-peanut-stew.webp",
       "imageAlt": "Orange peanut stew with sweet potato, red pepper, chickpeas and greens in a rustic bowl, topped with cilantro and peanuts",
       "imageCaption": "Soul-Soothing African Peanut Stew photo supplied by the user; recipe by Angela Liddon, Oh She Glows, via CBC Life."
+    },
+    {
+      "id": "flatbread-wraps",
+      "title": "Flatbread wraps",
+      "category": "Small dishes and sides",
+      "tags": ["no-yeast"],
+      "pinned": false,
+      "servings": 9,
+      "prepTime": 5,
+      "cookTime": "about 20-25 minutes",
+      "ingredients": [
+        { "quantity": 350, "unit": "g", "item": "plain flour (all-purpose flour)" },
+        { "quantity": 100, "unit": "g", "item": "whole wheat flour" },
+        { "quantity": "3/4", "unit": "tsp", "item": "salt" },
+        { "quantity": 50, "unit": "g", "item": "unsalted butter" },
+        { "quantity": 277.5, "unit": "ml", "item": "milk" },
+        { "quantity": "", "unit": "", "item": "extra plain flour, for dusting and adjusting the dough" }
+      ],
+      "steps": [
+        "Gently heat the milk and butter together on the stove or in the microwave, just until the butter melts.",
+        "Mix both flours and the salt in a bowl. Stir in the warm milk and butter to form a dough.",
+        "Knead on a lightly floured surface for about 2 minutes, until smooth. Use a little extra flour only if the dough is too sticky.",
+        "Cover the dough and leave it at room temperature for about 30 minutes.",
+        "Divide into 9 equal pieces and shape into balls. On a floured surface, roll each into a round about 20cm across and 2-3mm thick.",
+        "Heat a dry nonstick pan over high heat. Cook one wrap for 1-1 1/2 minutes, until puffed with golden patches underneath. Flip and cook for another 45-60 seconds. Adjust the heat if it scorches or turns too crisp for wrapping.",
+        "Stack the cooked wraps inside a clean tea towel to trap moisture and keep them soft while cooking the remaining dough."
+      ],
+      "notes": "Adapted from Nagi Maehashi's Easy Soft Flatbread (No Yeast), RecipeTin Eats; instructions paraphrased. This recipe's 1x base is the user's 1.5x batch: 450g total flour, with 100g replaced by whole wheat flour, and butter kept at 50g rather than increased to 75g. Milk is 1.5 times the source's metric 185ml; salt is also scaled by 1.5. Makes 9 wraps at the source's size. Allow an additional 30 minutes for resting; cooking time is estimated for 9 wraps cooked individually. Refrigerate uncooked dough for around 3 days or freeze cooked wraps.",
+      "link": "https://www.recipetineats.com/easy-soft-flatbread-yeast/",
+      "image": "images/flatbread-wraps.webp",
+      "imageAlt": "Round flatbread wrap with golden brown blisters cooking in a black frying pan",
+      "imageCaption": "Flatbread wraps photo supplied by the user."
     }
   ]
 }
